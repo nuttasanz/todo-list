@@ -74,6 +74,9 @@ const HomePage = () => {
   return (
     <>
       <div className="flex flex-col sm:flex-row items-center gap-5">
+        <h1 className="w-full text-center">
+          สวัสดีครับผมจะมาลองใช้​ Pull Request ครับ
+        </h1>
         <h1 className="font-bold">TODO LIST</h1>
         <DialogComponent
           trigger={
